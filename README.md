@@ -47,5 +47,5 @@ Aplikasi web berbasis Laravel yang menerapkan 14 konsep Pemrograman Berorientasi
 4. Atur nama database di `.env`, lalu jalankan: `php artisan migrate:fresh --seed`
 5. Jalankan server: `php artisan serve`
 
-## Tautan Video Demonstrasi
-- YouTube: [Isi Link Video YouTube Anda]
+## Video Demonstrasi
+https://youtu.be/6RwBqoiZw5w?is=SSBsUwjzrHn2W8qf
